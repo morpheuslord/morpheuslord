@@ -8,6 +8,9 @@ on:
     branches:
       - main
 
+permissions:
+  contents: write
+
 jobs:
   generate:
     runs-on: ubuntu-latest
@@ -27,5 +30,8 @@ jobs:
         with:
           target_branch: output
           build_dir: dist
+          commit_message: "chore: update snake animation"
+          author: morpheuslord <70637311+morpheuslord@users.noreply.github.com>
+          committer: morpheuslord <70637311+morpheuslord@users.noreply.github.com>
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
