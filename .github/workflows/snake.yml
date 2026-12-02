@@ -11,27 +11,48 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: snake
+  cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
     timeout-minutes: 10
 
     steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
       - name: Generate snake SVG
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=B20000&color_dots=#1a1a1a,#3d0000,#660000,#990000,#B20000
+            snake/github-contribution-grid-snake.svg
+            snake/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=B20000&color_dots=#1a1a1a,#3d0000,#660000,#990000,#B20000
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
-          build_dir: dist
+          build_dir: snake
           commit_message: "chore: update snake animation"
           author: morpheuslord <70637311+morpheuslord@users.noreply.github.com>
           committer: morpheuslord <70637311+morpheuslord@users.noreply.github.com>
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # Commits on the default branch are what count on the contribution graph.
+      # The timestamp file guarantees there is always something to commit.
+      - name: Commit snapshot to main
+        run: |
+          git config user.name "morpheuslord"
+          git config user.email "70637311+morpheuslord@users.noreply.github.com"
+          date -u +"%Y-%m-%dT%H:%M:%SZ" > snake/last-updated.txt
+          git add snake
+          git commit -m "chore: snake snapshot $(date -u +%Y-%m-%d)"
+          git pull --rebase origin main
+          git push origin HEAD:main
