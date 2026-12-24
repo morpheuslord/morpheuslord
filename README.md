@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,40:7a0000,72:B20000,100:1a1a1a&height=230&section=header&text=Chiranjeevi%20G&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Lead%20Security%20Engineer%20%7C%20Cloud%20Security%20%7C%20DevSecOps%20%7C%20AI%20Security%20Automation&descSize=17&descAlignY=56&animation=fadeIn&stroke=B20000&strokeWidth=1" width="100%"/>
 
 <!-- Typing animation -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=B20000&center=true&vCenter=true&width=700&lines=Lead+Security+Engineer+%40+Cygne+Noir+Cyber;Cloud+Security+%7C+DevSecOps+%7C+VAPT;AI-Driven+Security+Automation+%7C+LLM+Workflows;7x+Published+Researcher+%7C+100K%2B+Blog+Reads;Building+Tools+That+Think+Like+Attackers" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=B20000&center=true&vCenter=true&width=700&lines=Lead+Security+Engineer+%40+Cygne+Noir+Cyber;Cloud+Security+%7C+DevSecOps+%7C+Supply+Chain+Security;AI-Driven+Security+Automation+%7C+LLM+Workflows;7x+Published+Researcher+%7C+100K%2B+Blog+Reads;Building+Tools+That+Think+Like+Attackers" alt="Typing SVG" />
 
 <br/>
 
@@ -23,14 +23,14 @@
 
 <!-- About section -->
 <img src="https://capsule-render.vercel.app/api?type=rect&color=B20000&height=2&width=100%" width="100%"/>
-<b>Lead Security Engineer</b> at Cygne Noir Cyber with 3+ years across cybersecurity, backend development, and agentic AI systems. Sole author of a production dating-app backend and the security architecture around it, including autonomous threat detection and response. I hold sign-off on security architecture and risk acceptance, own SOC 2 readiness and cloud security across client deployments, and build automation-first security tooling.
+<b>Lead Security Engineer</b> at Cygne Noir Cyber with 3+ years across cybersecurity, backend development, and agentic AI systems. Sole author of a production dating-app backend and the security architecture around it, including autonomous threat detection and response. I hold sign-off on security architecture and risk acceptance, own SOC 2 readiness and cloud security across client deployments, and build automation-first security tooling. Outside work I maintain open-source security tools and run a homelab.
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=python" height="16"/> &nbsp; Python automation, red team tooling, agent workflows<br/>
-<img src="https://skillicons.dev/icons?i=linux" height="16"/> &nbsp; Web app pentesting, exploitation, privilege escalation<br/>
+<img src="https://skillicons.dev/icons?i=python" height="16"/> &nbsp; Python automation, security tooling, agent workflows<br/>
+<img src="https://skillicons.dev/icons?i=linux" height="16"/> &nbsp; Linux hardening, boot-time analysis, SBOM and supply-chain security<br/>
 <img src="https://skillicons.dev/icons?i=aws" height="16"/> &nbsp; AWS &amp; Azure cloud security, Terraform IaC, DevSecOps<br/>
-<img src="https://skillicons.dev/icons?i=docker" height="16"/> &nbsp; LLM integrations (GPT, Llama, Ollama), agentic pipelines, SBOM<br/>
+<img src="https://skillicons.dev/icons?i=docker" height="16"/> &nbsp; LLM integrations (GPT, Claude, Llama, Ollama), agentic pipelines, MCP servers<br/>
 <img src="https://skillicons.dev/icons?i=git" height="16"/> &nbsp; Technical researcher — 7 papers, 100K+ blog reads
 
 <br/><br/>
@@ -138,12 +138,13 @@
 <!-- Skill icons grid using skillicons.dev -->
 <img src="https://skillicons.dev/icons?i=python,bash,js,linux,docker,kubernetes" /><br/>
 <img src="https://skillicons.dev/icons?i=aws,azure,terraform,flask,pytorch,git" /><br/>
+<img src="https://skillicons.dev/icons?i=fastapi,nextjs,flutter,postgres,redis,cloudflare" /><br/>
 <img src="https://skillicons.dev/icons?i=sqlite,postman,latex,github,vscode,qt" />
 
 <br/><br/>
 
 <!-- Specialty badges -->
-<img src="https://img.shields.io/badge/Red%20Team%20%26%20VAPT-Offensive%20Security-B20000?style=for-the-badge&logo=kalilinux&logoColor=white&labelColor=1a1a1a"/>
+<img src="https://img.shields.io/badge/DevSecOps-Semgrep%20%7C%20Trivy%20%7C%20Checkov-B20000?style=for-the-badge&labelColor=1a1a1a"/>
 &nbsp;
 <img src="https://img.shields.io/badge/AI%20Automation-LLM%20Agentic%20Workflows-B20000?style=for-the-badge&logo=openai&logoColor=white&labelColor=1a1a1a"/>
 
@@ -168,20 +169,51 @@
 
 <br/>
 
+<div align="center">
+<a href="https://www.bestpractices.dev/projects/18398"><img src="https://img.shields.io/badge/Stackweight-OpenSSF%20Best%20Practices%20passing-B20000?style=flat-square&labelColor=1a1a1a" alt="Stackweight: OpenSSF Best Practices passing"/></a>
+&nbsp;
+<a href="https://www.bestpractices.dev/projects/17439"><img src="https://img.shields.io/badge/CloudG-OpenSSF%20Best%20Practices%20passing-B20000?style=flat-square&labelColor=1a1a1a" alt="CloudG: OpenSSF Best Practices passing"/></a>
+&nbsp;
+<a href="https://www.bestpractices.dev/projects/18378"><img src="https://img.shields.io/badge/GVA-OpenSSF%20Best%20Practices%20passing-B20000?style=flat-square&labelColor=1a1a1a" alt="GVA: OpenSSF Best Practices passing"/></a>
+&nbsp;
+<a href="https://www.bestpractices.dev/projects/17430"><img src="https://img.shields.io/badge/Startup--SBOM-OpenSSF%20Best%20Practices%20passing-B20000?style=flat-square&labelColor=1a1a1a" alt="Startup-SBOM: OpenSSF Best Practices passing"/></a>
+</div>
+
+<br/>
+
 | Project | Stack | Description |
 |---------|-------|-------------|
-| [**PICOTTY**](https://github.com/morpheuslord/PICOTTY) | `CircuitPython` `Python` `Embedded` | Networked serial console for fleets of headless machines: Pi Pico nodes with W5100S Ethernet and USB HID injection, a Pi Zero 2 W hub with live WebSocket streaming, YAML runbooks, and OTA firmware updates with rollback protection |
-| [**GPT-Vuln-Analyzer**](https://github.com/morpheuslord/GPT_Vuln-analyzer) | `Python` `GPT` `Llama2` `Ollama` | AI-assisted vulnerability analysis with DNS recon and subdomain enumeration across multiple LLM backends |
-| [**HackBot**](https://github.com/morpheuslord/HackBot) | `Python` `GPT` | LLM-powered assistant for security analysis, code inspection, and scan result interpretation |
-| [**CloudG**](https://github.com/morpheuslord/cloudg) | `Python` `Cloud Security` | Maps AWS/Azure/GCP into a graph, merges security scanner findings across 28 compliance frameworks, and generates reports, attack paths and RAG exports || [**CVE-LLM-Dataset**](https://github.com/morpheuslord/CVE-llm_dataset) | `Dataset` `NLP` | Structured CVE dataset for training and evaluating LLMs on vulnerability intelligence |
+| [**Stackweight**](https://github.com/morpheuslord/stackweight) | `Python` `FastAPI` `Next.js` `Terraform` | Reads Terraform and Ansible stacks without running them, then estimates monthly cost (hidden costs included), load on each component and what saturates first. Self-hosted, with a CLI on PyPI |
+| [**CloudG**](https://github.com/morpheuslord/cloudg) | `Python` `Cloud Security` `MCP` | Maps AWS, Azure and GCP into a graph, merges Prowler, ScoutSuite, Checkov and Trivy findings across 28 compliance frameworks, and generates reports, attack paths and RAG exports. Also runs as an MCP server |
+| [**GVA (GPT-Vuln-Analyzer)**](https://github.com/morpheuslord/GPT_Vuln-analyzer) | `Python` `LLM` `CI/CD` | Rebuilt in v2 as a security triage and bug-hunting toolkit. Each tool runs a deterministic analysis next to an LLM one, and only the code can confirm or close a finding. It never exploits anything |
+| [**Startup-SBOM**](https://github.com/morpheuslord/Startup-SBOM) | `Python` `Linux` `SBOM` | Static analysis of Linux root filesystems, containers and images: what runs at boot, which CVEs are reachable through it, and how they chain. Ships as a CLI and a GitHub Action, and is listed in the CycloneDX Tool Center |
+| [**Komodo Hub**](https://github.com/morpheuslord/komo.do-hub) | `Flutter` `Android` | Android app for the Komodo deploy manager: servers, stacks, containers, builds, logs and terminals from a phone. v2 is a full rewrite in Flutter |
+| [**Simple Chat Bot**](https://github.com/morpheuslord/simple_chat_bot) | `Python` `Docker` `Cloudflare` | Self-hosted website chatbot that answers only from the documents you give it and cites them. Has an admin console and abuse protection |
+| [**Argus Council**](https://github.com/lordprime/Argus-Council) | `FastAPI` `React` `LLM Agents` | Self-hosted council of LLM agents that plan, debate and vote on research and coding work, with a human able to step in. Built with [lordprime](https://github.com/lordprime) |
+| [**Isolated Cloud Honeypot**](https://github.com/Cygnenoir-Cyber/isolated-cloud-honeypot) | `Python` `AWS` `CloudFormation` | Cygne Noir Cyber's open-source web honeypot for AWS, in its own VPC with no way out except its log bucket. Still pre-release |
+| [**PICOTTY**](https://github.com/morpheuslord/PICOTTY) | `CircuitPython` `Python` `Embedded` | Networked serial console for fleets of headless machines: Pi Pico nodes with W5100S Ethernet and USB HID injection, a Pi Zero 2 W hub with live WebSocket streaming, YAML runbooks, and OTA firmware updates with rollback protection. Covered by Hackaday, CNX Software and Tom's Hardware |
+| [**HackBot**](https://github.com/morpheuslord/HackBot) | `Python` `Pydantic AI` `MCP` | Rewritten as a multi-agent security research assistant for students. An orchestrator runs specialist agents in parallel over SARIF reports, code, configs and logs |
 | [**CVE-LLM-Dataset**](https://github.com/morpheuslord/CVE-llm_dataset) | `Dataset` `NLP` | Structured CVE dataset for training and evaluating LLMs on vulnerability intelligence |
-| [**Startup-SBOM**](https://github.com/morpheuslord/Startup-SBOM) | `Python` `Linux` `SBOM` | Reverse-engineers Linux boot to produce SBOM-style startup and persistence vector output |
 | [**QuadraInspect**](https://github.com/morpheuslord/QuadraInspect) | `Python` `Android` | Automated APK security analysis framework for permission inspection and vulnerability detection |
 | [**Brute Framework**](https://github.com/morpheuslord/Brute-Framework) | `Python` `Windows` | All-in-one Windows security testing framework rebuilt from scratch, inspired by PentestBox |
 | [**Nmap-API**](https://github.com/morpheuslord/Nmap-API) | `Python` `REST` `Flask` | RESTful API wrapper around Nmap for programmatic network scanning via structured endpoints |
 | [**C2C-Server**](https://github.com/morpheuslord/C2C-Server) | `Python` `Red Team` | Command-and-control server demonstrating real-world C2 communication and attack patterns |
 | [**WinFiHack**](https://github.com/morpheuslord/WinFiHack) | `Python` `WiFi` `Windows` | WiFi automation experiments using native Windows wireless networking libraries |
-| [**Komo.do-Hub**](https://github.com/morpheuslord/Komodo-Hub) | `Java` `Node.js` `React Native` | Mobile interface for the Komodo container management platform |
+
+<br/>
+
+<!-- Hardware & Homelab -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=B20000&height=2&width=100%" width="100%"/>
+
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=9999&color=B20000&center=true&vCenter=true&width=400&lines=Hardware+%26+Homelab" alt="Hardware and homelab"/>
+</div>
+
+<br/>
+
+- **8-bay SATA JBOD backplane:** a 4-layer PCB I designed in KiCad for 2.5" SSDs. It is fabricated, assembled and running in my rack
+- **Homelab:** a self-built mini-rack of ThinkCentre nodes on Proxmox VE, with Docker stacks deployed through Komodo, self-hosted Gitea, and Proxmox Backup Server syncing to S3 storage on the JBOD
+- **IP-KVM:** an [ESP-KVM](https://github.com/espkvm/espkvm) build on an ESP32-P4 board, with a 3D-printed case in progress
 
 <br/>
 
