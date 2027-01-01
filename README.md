@@ -184,6 +184,7 @@
 | Project | Stack | Description |
 |---------|-------|-------------|
 | [**Stackweight**](https://github.com/morpheuslord/stackweight) | `Python` `FastAPI` `Next.js` `Terraform` | Reads Terraform and Ansible stacks without running them, then estimates monthly cost (hidden costs included), load on each component and what saturates first. Self-hosted, with a CLI on PyPI |
+| [**BackChatter**](https://github.com/morpheuslord/backchatter) | `Python` `Flutter` `Next.js` `Android` `Cybersecurity` | Backchatter is an Android app that records which servers every app on your phone contacts, when, and how much it sends. No root, no ADB, no account. |
 | [**CloudG**](https://github.com/morpheuslord/cloudg) | `Python` `Cloud Security` `MCP` | Maps AWS, Azure and GCP into a graph, merges Prowler, ScoutSuite, Checkov and Trivy findings across 28 compliance frameworks, and generates reports, attack paths and RAG exports. Also runs as an MCP server |
 | [**GVA (GPT-Vuln-Analyzer)**](https://github.com/morpheuslord/GPT_Vuln-analyzer) | `Python` `LLM` `CI/CD` | Rebuilt in v2 as a security triage and bug-hunting toolkit. Each tool runs a deterministic analysis next to an LLM one, and only the code can confirm or close a finding. It never exploits anything |
 | [**Startup-SBOM**](https://github.com/morpheuslord/Startup-SBOM) | `Python` `Linux` `SBOM` | Static analysis of Linux root filesystems, containers and images: what runs at boot, which CVEs are reachable through it, and how they chain. Ships as a CLI and a GitHub Action, and is listed in the CycloneDX Tool Center |
